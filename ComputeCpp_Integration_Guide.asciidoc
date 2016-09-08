@@ -231,9 +231,9 @@ The CMake example below illustrates the basic usage of
 
 Once `FindComputeCpp.cmake` is included in a `CMakeLists.txt` file, a series of
 predefined CMake path variables (set to relevant paths of the ComputeCpp
-Package) are available to the project's CMake configuration
-footnote:[ComputeCpp CMake variables are all prefixed by `COMPUTECPP` in their
-macro names.].
+Package) are available to the project's CMake configuration. 
+
+ComputeCpp CMake variables are all prefixed by `COMPUTECPP` in their macro names.
 
 In this case, we use `COMPUTECPP_INCLUDE_DIRECTORY` to add the ComputeCpp
 API headers to the include files processed by CMake.
