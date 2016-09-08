@@ -75,7 +75,7 @@ SYCL provides a heterogeneous platform integration using device queue, which is 
 
 === Constant Memory
 A region of global memory that remains constant during the
-execution of a kernel <<opencl-1.2-spec>>. The <<SYCL-Runtime,SYCL Runtime>> allocates and initializes memory objects placed into constant memory.
+execution of a kernel <<opencl-1.2-spec>>. The <<sycl-runtime,SYCL Runtime>> allocates and initializes memory objects placed into constant memory.
 
 === Device
 A SYCL device encapsulates OpenCL devices and the
