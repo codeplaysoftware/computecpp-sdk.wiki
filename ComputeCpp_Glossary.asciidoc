@@ -23,25 +23,25 @@
 === Accessor
 An accessor is an interface which allows a kernel function to access data
 managed by a buffer or image class. Accessors are used to express the
-dependencies among the different https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#CommandGroupFunctor[command groups].
+dependencies among the different <<command-group,command groups>>.
 
 === Buffer
 The buffer class manages data for the SYCL C++ host application and the SYCL
 device kernels. The buffer class acquires ownership of any host pointers,
-that are passed to its constructors. The buffer and https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#accessor[accessor]
+that are passed to its constructors. The buffer and <<accessor,accessor>>
 classes are responsible for tracking memory transfers and guaranteeing data
-consistency among the different kernels. The <<SYCLRuntime,SYCL Runtime>>
+consistency among the different kernels. The <<sycl-runtime,SYCL Runtime>>
 manages the memory allocations on both the host and the device within the
 lifetime of the buffer object.
 
 === Barrier
 Command Queue Barrier:::
     The SYCL API provides two variants for functions that force synchronisation
-    on a SYCL command queue. The `cl::sycl::queue::wait()` and `cl::sycl::queue::wait_and_throw()` functions force the SYCL command queue to wait for the execution of the <<CommandGroupFunctor, Command Group Functor>> before it is able to continue executing.
+    on a SYCL command queue. The `cl::sycl::queue::wait()` and `cl::sycl::queue::wait_and_throw()` functions force the SYCL command queue to wait for the execution of the <<command-group-functor, Command Group Functor>> before it is able to continue executing.
   Kernel Execution Work Group Barrier:::
-    The <<WorkGroup, Work-Group>> barrier, `cl::sycl::group::barrier`, is a
+    The <<work-group, Work-Group>> barrier, `cl::sycl::group::barrier`, is a
     memory synchronization point on a work-group.
-    All the <<WorkItem,Work-Items>> of a work-group have to
+    All the <<work-item,Work-Items>> of a work-group have to
     execute any work-item continues execution after the barrier. Additionally,
     any access on the corresponding memory address space before the barrier,
     must complete before continuing to process any data from that memory space
@@ -66,10 +66,10 @@ and images.
 
 === Command Group Scope
 The command group scope is the function scope defined by the command group
-functor. <<Handler,Command Group Handler>> object lifetime is restricted to the Command Group Scope.
+functor. <<handler,Command Group Handler>> object lifetime is restricted to the Command Group Scope.
 
 === Command Queue
-A SYCL Command Queue is an object that holds <<CommandGroups, Command Groups>>
+A SYCL Command Queue is an object that holds <<command-group, Command Groups>>
 that will be executed on a SYCL device.
 SYCL provides a heterogeneous platform integration using device queue, which is the minimum requirement for a SYCL application to run on a SYCL device.
 
@@ -79,7 +79,7 @@ execution of a kernel <<opencl-1.2-spec>>. The <<sycl-runtime,SYCL Runtime>> all
 
 === Device
 A SYCL device encapsulates OpenCL devices and the
-<<SYCLHostDevice,SYCL host device>>, which can SYCL kernels on host.
+<<sycl-host-device,SYCL host device>>, which can SYCL kernels on host.
 
 === Device Compiler
 A SYCL device compiler is a compiler that produces OpenCL device binaries from a valid SYCL program.
@@ -103,7 +103,7 @@ an one, two or three dimensional value that starts at 0 per dimension.
 
 
 === Group Range
-A group range is the size of the <<WorkGroup,Work-Group>> for every dimension.
+A group range is the size of the <<work-group,Work-Group>> for every dimension.
 
 === Command Group Handler
 The Command Group Handler class provides the interface for the commands that
@@ -113,8 +113,8 @@ scope.
 
 === ID
 It is a unique identifier of an item in an index space. It can be one, two or three dimensional index space, since the SYCL Kernel execution model is an
-<<NDRange,nd-range>>. It is one of the
-<<IndexSpaceClasses, Index Space Classes>>.
+<<ndrange-nd-range,nd-range>>. It is one of the
+<<index-space-classes, Index Space Classes>>.
 
 === Image
 Images in SYCL, like buffers, are abstractions of the OpenCL equivalent. As
@@ -128,17 +128,17 @@ implementations of SYCL. A SYCL implementer is required to document the
 implementation defined behavior.
 
 === Index Space Classes
-OpenCL Kernel Execution Model defines an <<NDRange, nd-range>> index space.
-The SYCL runtime class that defines an <<NDRange, nd_range>> is the
+OpenCL Kernel Execution Model defines an <<ndrange-nd-range, nd-range>> index space.
+The SYCL runtime class that defines an <<ndrange-nd-range, nd_range>> is the
 `cl::sycl::nd_range`, which takes as input the sizes of global and local
 work-items, represented using the `cl::sycl::range` class. The kernel library
-classes for indexing in the defined <<NDRange, nd_range>> are the following
+classes for indexing in the defined <<ndrange-nd-range, nd_range>> are the following
 classes:
-  * `cl::sycl::id` : The basic index class representing a work-item <<ID, ID>>.
-  * `cl::sycl::item` : The index class that contains the global and local work-item <<ID, ID>>.
-  * `cl::sycl::nd_item` : The index class that contains the global, local work-item <<ID, ID>> and the <<GroupID, Group ID>>.
+  * `cl::sycl::id` : The basic index class representing a work-item <<id, ID>>.
+  * `cl::sycl::item` : The index class that contains the global and local work-item <<id, ID>>.
+  * `cl::sycl::nd_item` : The index class that contains the global, local work-item <<id, ID>> and the <<group-id, Group ID>>.
   * `cl::sycl::group` : The group class that contains the global and local
-    <<GroupID, Group ID>> and the methods on a <<WorkGroup,Work-Group>>.
+    <<group-id, Group ID>> and the methods on a <<work-group,Work-Group>>.
 
 === Integration Header
 The *integration header* is a pass:[C++] header file generated by
@@ -146,7 +146,7 @@ pass:[compute++] that includes all the information the <<sycl-runtime,SYCL
 Runtime>> requires to access the device kernels.
 
 === Item ID
-The <<IndexSpaceClasses,index class>> that contains the global and local  <<WorkItemID, Work-Item ID>>.
+The <<index-space-classes,index class>> that contains the global and local  <<work-item-id, Work-Item ID>>.
 
 === Kernel
 A SYCL kernel is a C++ functor or lambda function that is compiled to
@@ -158,7 +158,7 @@ OpenCL device or on the host.
 Issuing a kernel to an OpenCL device.
 
 === Kernel Functor
-See <<Kernel>>.
+See <<kernel,Kernel>>.
 
 === Kernel Name
 A kernel name is a class type that is used to assign a name to the kernel
@@ -167,7 +167,7 @@ device compiler.
 
 === Kernel Scope
 The function scope of a kernel functor or lambda function. Note that
-any function or method called from the <<Kernel,kernel>> is also compiled in
+any function or method called from the <<kernel,kernel>> is also compiled in
 kernel scope. The kernel scope allows C++ language extensions as well as
 restrictions to reflect the capabilities of OpenCL devices. The extensions
 and restrictions are defined in the SYCL device compiler
@@ -179,14 +179,14 @@ and accessible only by work-items in that work-group.
 
 === NDRange (nd-range)
 The OpenCL Execution Model is based on a three-dimensional index space, where
-<<WorkItem,Work-Items>> are grouped into <<WorkGroup,Work-Groups>>. The size
+<<work-item,Work-Items>> are grouped into <<work-group,Work-Groups>>. The size
 of the `cl::sycl::nd_range` is given by the total number of work-items per
 dimension and the number of work-groups per dimension. The size of an nd_range
 is represented using a `cl::sycl::range`. The minimum size of a `cl::sycl::range` is 1 per dimension, consequently, the minimum size of an
 `cl::sycl::nd_range` is 1 per dimension.
 
 === Platform
-The host plus a collection of devices managed by the OpenCL framework that allow an application to share resources and execute kernels on devices in the platform.<<opencl-2.1-spec>>
+The host plus a collection of devices managed by the OpenCL framework that allow an application to share resources and execute kernels on devices in the platform.
 A SYCL application can target one or multiple OpenCL platforms provided by
 OpenCL device vendors.
 
@@ -241,10 +241,10 @@ One of a collection of parallel executions of a kernel invoked on a device by a 
 === Work-Item ID
   Local Work-Item ID:::
     A unique identifier of a work-item among other work-items of a
-    <<WorkGroup,Work-Group>>.
+    <<work-group,Work-Group>>.
   Global Work-Item ID:::
     A unique identifier of a work-item among all the work-items in the
-    <<NDRange,nd-range>>.
+    <<ndrange-nd-range,nd-range>>.
 
 === Bibliography
 
