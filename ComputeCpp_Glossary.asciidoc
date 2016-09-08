@@ -23,7 +23,7 @@
 [[Accessor]]Accessor::
   An accessor is an interface which allows a kernel function to access data
   managed by a buffer or image class. Accessors are used to express the
-  dependencies among the different <<CommandGroupFunctor,command groups>>.
+  dependencies among the different https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#CommandGroupFunctor[command groups].
   <<sycl-spec>>
 
 [[Buffer]]Buffer::
