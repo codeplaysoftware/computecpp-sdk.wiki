@@ -310,7 +310,7 @@ for that specific version of the package.
 
 === ComputeCpp Runtime Execution
 
-Figure 3 above shows how the ComputeCpp Runtime
+Figure 3 below shows how the ComputeCpp Runtime
 works during execution.
 The ComputeCpp Runtime spawns a _scheduling_ thread when the first SYCL object
 is created. The thread is stopped when the last SYCL object is destroyed. An
