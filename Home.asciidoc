@@ -8,11 +8,23 @@
 :coderay-css: style
 :copycss:
 :linkcss:
-include::adoc_links.asciidoc[]
+:computecppUrl: https://computecpp.codeplay.com
+:syclSpecUrl: http://www.khronos.org/registry/sycl/specs/sycl-1.2.pdf
+:spirUrl: http://www.khronos.org/faq/spir
+:platformSupportUrl: https://computecpp.codeplay.com/releases/latest/platform-support-notes
+:computecppInfoUrl: https://computecpp.codeplay.com/releases/latest/information-manual
+:ccpApiDoc: https://computecpp.codeplay.com/releases/latest/api-guide/
+:computeppUrl: https://computecpp.codeplay.com/releases/latest/computepp-manual
+:streamUrl: https://computecpp.codeplay.com/releases/latest/stream-manual
+:syclParallelStlUrl: https://github.com/KhronosGroup/SyclParallelSTL
+:computecppIntegrationGuide: https://github.com/computecpp-sdk/html/ComputeCpp_Integration_Guide.html
+:opencl12Url: https://www.khronos.org/registry/cl/specs/opencl-1.2.pdf
+:computecppReleaseNotesUrl: https://computecpp.codeplay.com/latest/Release_notes
+:eigenSYCLUrl: https://bitbucket.org/benoitsteiner/opencl/branch/Codeplay
 {author}
 
 
-image:images/ComputeCpp.svg[ComputeCpp(TM)]
+image:images/ComputeCpp.png[ComputeCpp(TM)]
 
 :numbered!:
 [abstract]
@@ -33,7 +45,7 @@ link:{syclParallelStlUrl}[SYCL Parallel STL], math libraries like link:{eigenSYC
 
 [ComputeCppPackage]
 .ComputeCpp Package Components
-image::images/ComputeCppPackageContent.svg[ComputeCpp Package Components]
+image::images/ComputeCppPackageContent.png[ComputeCpp Package Components]
 
 
 The ComputeCpp Package includes the components of the ComputeCpp Community Edition
@@ -232,7 +244,7 @@ work-groups can only be one, two or four as shown in the following
 
 [parallel_for_execution]
 .Vector Addition Diagram
-image::images/parallel_for_execution.svg[Vector Addition Diagram]
+image::images/parallel_for_execution.png[Vector Addition Diagram]
 
 On line number <26>, `accessorC` (a write only accessor) is used to store the
 result of the addition of the read-only accessors `accessorA` and `accessorB` is

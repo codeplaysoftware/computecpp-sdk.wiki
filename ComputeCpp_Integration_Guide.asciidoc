@@ -5,7 +5,19 @@ ComputeCpp : ComputeCpp Integration Guide
 :computePP: compute++
 :version: 0.1
 
-include::adoc_links.adoc[]
+:computecppUrl: https://computecpp.codeplay.com
+:syclSpecUrl: http://www.khronos.org/registry/sycl/specs/sycl-1.2.pdf
+:spirUrl: http://www.khronos.org/faq/spir
+:platformSupportUrl: https://computecpp.codeplay.com/releases/latest/platform-support-notes
+:computecppInfoUrl: https://computecpp.codeplay.com/releases/latest/information-manual
+:ccpApiDoc: https://computecpp.codeplay.com/releases/latest/api-guide/
+:computeppUrl: https://computecpp.codeplay.com/releases/latest/computepp-manual
+:streamUrl: https://computecpp.codeplay.com/releases/latest/stream-manual
+:syclParallelStlUrl: https://github.com/KhronosGroup/SyclParallelSTL
+:computecppIntegrationGuide: https://github.com/computecpp-sdk/html/ComputeCpp_Integration_Guide.html
+:opencl12Url: https://www.khronos.org/registry/cl/specs/opencl-1.2.pdf
+:computecppReleaseNotesUrl: https://computecpp.codeplay.com/latest/Release_notes
+:eigenSYCLUrl: https://bitbucket.org/benoitsteiner/opencl/branch/Codeplay
 
 == Objective of this document
 
@@ -46,7 +58,7 @@ link:platform_support_notes{fileExtension}[ComputeCpp Platform Support Notes].
 
 [ComputeCppPackageContent]
 .ComputeCpp Package Content Diagram
-image::images/ComputeCppPackageContent.svg[ComputeCpp Package Content diagram]
+image::images/ComputeCppPackageContent.png[ComputeCpp Package Content diagram]
 
 The ComputeCpp Package contains the ComputeCpp implementation files.
 The Components of the package are shown in <<ComputeCppPackageContent>> and
@@ -101,7 +113,7 @@ ComputeCpp to work.
 
 [ComputeCppProgramBuild]
 .ComputeCpp Program Build
-image::images/ComputeCppProgramBuild.svg[ComputeCpp Program Build]
+image::images/ComputeCppProgramBuild.png[ComputeCpp Program Build]
 
 In order to implement the multiple-compiler approach from ComputeCpp,
 the build system has to include the
@@ -313,7 +325,7 @@ depending on the implementation.
 
 [ComputeCppThreadDiagram]
 .ComputeCpp Thread Diagram
-image::images/ComputeCppThreadDiagram.svg[ComputeCpp Thread Diagram]
+image::images/ComputeCppThreadDiagram.png[ComputeCpp Thread Diagram]
 
 == Redistributing SYCL applications using ComputeCpp
 
