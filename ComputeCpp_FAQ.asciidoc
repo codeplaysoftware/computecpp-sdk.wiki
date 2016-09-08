@@ -112,7 +112,7 @@ to integration within new or existing toolchains. The SYCL application can be
 built with any pass:[C++] compiler to produce the native pass:[C++] executable and the
 ComputeCpp device compiler is only used for the SYCL device kernels.
 More information can be found at
-<<ComputeCpp_Integration_Guide.asciidoc#, ComputeCpp Integration Guide>>
+https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Integration_Guide#computecpp--computecpp-integration-guide[ComputeCpp Integration Guide>>
 
 
 === Which platforms does ComputeCpp(TM) Community Edition Support?
@@ -125,7 +125,7 @@ link:https:{platformSupportUrl}[Platform Support Notes].
 
 SYCL kernel functions are standard pass:[C++]. Therefore, a SYCL kernel
 function can execute on the
-<<ComputeCpp_Glossary.asciidoc#SYCLHostDevice, SYCL Host Device>>
+https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#sycl-host-device[SYCL Host Device]
 allowing developers to use their preferred pass:[C++] debuggers to debug their code on
 the host CPU. ComputeCpp(TM) Community Edition does not provide a SYCL device
 debugger, but ComputeCpp(TM) Debuggers will be available in the future.
