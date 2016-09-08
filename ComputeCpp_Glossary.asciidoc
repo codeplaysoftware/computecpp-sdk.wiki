@@ -191,7 +191,7 @@ A SYCL application can target one or multiple OpenCL platforms provided by
 OpenCL device vendors.
 
 === Private Memory
-A region of memory private to a work-item. Variables defined in one workitem’s private memory are not visible to another work-item. <<opencl-2.1-spec>>
+A region of memory private to a work-item. Variables defined in one workitem’s private memory are not visible to another work-item. 
 
 === Program Object
 A program object in SYCL is an OpenCL program object encapsulated in a SYCL
