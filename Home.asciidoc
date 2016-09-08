@@ -179,12 +179,12 @@ we use the _default_ SYCL device chosen by the ComputeCpp runtime library on
 `cl::sycl::queue` construction.
 
 
-The <<link:CommandGroupFunctor,SYCL command group functor>> encapsulates the vector
+The <<CommandGroupFunctor,SYCL command group functor>> encapsulates the vector
 addition kernel alongside with the input and output operations.
 On line number <19> we define the lambda function (our command group functor)
 and submit it to the our  queue object `deviceQueue`.
 
-The <<link:{ComputeCpp_Glossary}CommandGroupFunctor, Command Group>> defines the
+The <<{ComputeCpp_Glossary}CommandGroupFunctor, Command Group>> defines the
 <<CommandGroupScope, Command Group Scope>>. Any object that takes a
 _cl::sycl::handler_ object can only be used in
 <<CommandGroupScope, Command Group Scope>>. The _cl::sycl::handler_ object can
