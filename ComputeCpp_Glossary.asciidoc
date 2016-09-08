@@ -24,12 +24,11 @@
 An accessor is an interface which allows a kernel function to access data
 managed by a buffer or image class. Accessors are used to express the
 dependencies among the different https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#CommandGroupFunctor[command groups].
-<<sycl-spec>>
 
 === Buffer
 The buffer class manages data for the SYCL C++ host application and the SYCL
 device kernels. The buffer class acquires ownership of any host pointers,
-that are passed to its constructors. The buffer and <<Accessor,accessor>>
+that are passed to its constructors. The buffer and https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#accessor[accessor]
 classes are responsible for tracking memory transfers and guaranteeing data
 consistency among the different kernels. The <<SYCLRuntime,SYCL Runtime>>
 manages the memory allocations on both the host and the device within the
@@ -76,7 +75,7 @@ SYCL provides a heterogeneous platform integration using device queue, which is 
 
 === Constant Memory
 A region of global memory that remains constant during the
-execution of a kernel <<opencl-1.2-spec>>. The <<SYCLRuntime,SYCL Runtime>> allocates and initializes memory objects placed into constant memory.
+execution of a kernel <<opencl-1.2-spec>>. The <<SYCL-Runtime,SYCL Runtime>> allocates and initializes memory objects placed into constant memory.
 
 === Device
 A SYCL device encapsulates OpenCL devices and the
