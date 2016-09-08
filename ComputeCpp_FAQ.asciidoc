@@ -16,7 +16,7 @@
 :opencl12Url: https://www.khronos.org/registry/cl/specs/opencl-1.2.pdf
 :computecppReleaseNotesUrl: https://computecpp.codeplay.com/latest/Release_notes
 :eigenSYCLUrl: https://bitbucket.org/benoitsteiner/opencl/branch/Codeplay
-image:images/ComputeCpp.png[ComputeCpp]
+image::images/ComputeCpp.png[ComputeCpp]
 
 === What Is SYCL(TM)?
 
