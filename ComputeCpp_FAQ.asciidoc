@@ -102,14 +102,14 @@ extensions to the SYCL kernel library classes, methods and functions.
 
 Yes. SYCL targets OpenCL devices but in the case where there is no OpenCL
 device available on the system, every SYCL implementation provides a SYCL
-Host device, which is a C++ multi-threaded native implementation of a SYCL
+Host device, which is a pass:[C++] multi-threaded native implementation of a SYCL
 device on the host CPU.
 
 === Can I use ComputeCpp in my existing toolchain?
 
 Yes. ComputeCpp is designed to be as flexible as possible when it comes
 to integration within new or existing toolchains. The SYCL application can be
-built with any C++ compiler to produce the native pass:[C++] executable and the
+built with any pass:[C++] compiler to produce the native pass:[C++] executable and the
 ComputeCpp device compiler is only used for the SYCL device kernels.
 More information can be found at
 <<ComputeCpp_Integration_Guide.asciidoc#, ComputeCpp Integration Guide>>
@@ -126,7 +126,7 @@ link:https:{platformSupportUrl}[Platform Support Notes].
 SYCL kernel functions are standard pass:[C++]. Therefore, a SYCL kernel
 function can execute on the
 <<ComputeCpp_Glossary.asciidoc#SYCLHostDevice, SYCL Host Device>>
-allowing developers to use their prefered C++ debuggers to debug their code on
+allowing developers to use their preferred pass:[C++] debuggers to debug their code on
 the host CPU. ComputeCpp(TM) Community Edition does not provide a SYCL device
 debugger, but ComputeCpp(TM) Debuggers will be available in the future.
 
