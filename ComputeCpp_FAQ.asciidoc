@@ -112,7 +112,7 @@ to integration within new or existing toolchains. The SYCL application can be
 built with any pass:[C++] compiler to produce the native pass:[C++] executable and the
 ComputeCpp device compiler is only used for the SYCL device kernels.
 More information can be found at
-https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Integration_Guide#computecpp--computecpp-integration-guide[ComputeCpp Integration Guide>>
+https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Integration_Guide#computecpp--computecpp-integration-guide[ComputeCpp Integration Guide]
 
 
 === Which platforms does ComputeCpp(TM) Community Edition Support?
