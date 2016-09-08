@@ -234,7 +234,7 @@ organized into _work-groups_.
 
 The `parallel_for` API used in the example is the simplest way of dispatching
 kernels to a SYCL device. The _number of work-groups_ is defined by the
-heuristics of the ComputeCpp runtime: An link:{computecppGlossary}#nd-range[ND-range] will be
+heuristics of the ComputeCpp runtime: An link:{computecppGlossary}#ndrange-nd-range[ND-range] will be
 implicitly constructed for the OpenCL execution of the
 link:{computecppGlossary}#kernel-functor[SYCL Kernel Functor] footnote:[If a `cl::sycl::nd_range`
 object is given to the `parallel_for` invocation, the SYCL runtime will be using
