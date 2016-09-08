@@ -20,10 +20,10 @@ image::https://raw.githubusercontent.com/codeplaysoftware/computecpp-sdk/master/
 
 === What Is SYCL(TM)?
 
-link:https://www.khronos.org/sycl[SYCL(TM)] is an open, royalty-free standard
+https://www.khronos.org/sycl[SYCL(TM)] is an open, royalty-free standard
 specification from the Khronos Group which defines a single source pass:[C++]
 programming layer that is built on top of
-link:https://www.khronos.org/opencl[OpenCL(TM)].
+https://www.khronos.org/opencl[OpenCL(TM)].
 SYCL(TM) allows developers to leverage pass:[C++] features on
 a wide range of heterogeneous devices supported by OpenCL, providing a
 foundation for creating efficient, portable and reusable middleware libraries
