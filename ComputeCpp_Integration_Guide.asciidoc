@@ -57,7 +57,8 @@ this document, there is a copy of the
 link:platform_support_notes{fileExtension}[ComputeCpp Platform Support Notes].
 
 ==== Figure 1: ComputeCpp Package Content Diagram
-image:https://github.com/codeplaysoftware/computecpp-sdk/raw/master/documents/images/ComputeCppPackageContent.svg[ComputeCpp Package Content diagram]
+.COmputeCppPackageContentDiagram
+image::https://github.com/codeplaysoftware/computecpp-sdk/raw/master/documents/images/ComputeCppPackageContent.svg[ComputeCpp Package Content diagram]
 
 The ComputeCpp Package contains the ComputeCpp implementation files.
 The Components of the package are shown in Figure 1 and
