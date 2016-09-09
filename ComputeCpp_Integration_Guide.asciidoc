@@ -19,6 +19,8 @@ ComputeCpp : ComputeCpp Integration Guide
 :computecppReleaseNotesUrl: https://computecpp.codeplay.com/latest/Release_notes
 :eigenSYCLUrl: https://bitbucket.org/benoitsteiner/opencl/branch/Codeplay
 
+:glossarySpir: https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#spir[SPIR(TM)]
+
 == Objective of this document
 
 The purpose of this guide is to offer guidelines on how to integrate
@@ -39,7 +41,7 @@ The following sections delve into further details on the above topics.
 
 The ComputeCpp(TM) Community Edition {version} targets the SYCL(TM) 1.2 Khronos
 link:{syclSpecUrl}[specification]. This release provides a pre-conformance beta
-edition for OpenCL(TM) 1.2 devices with https://github.com/codeplaysoftware/computecpp-sdk/wiki/ComputeCpp_Glossary#spir[SPIR(TM)] 1.2 support.
+edition for OpenCL(TM) 1.2 devices with {glossarySpir} 1.2 support.
 ComputeCpp supports AMD(TM) and Intel(TM) OpenCL 1.2 devices with compatible
 drivers. It also provides the capability of using the system for targeting the
 SYCL host device.
