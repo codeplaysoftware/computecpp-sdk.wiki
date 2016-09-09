@@ -11,6 +11,7 @@
 
 {author}
 ifdef::env-github[]
+
 :computecppUrl: https://computecpp.codeplay.com
 :syclSpecUrl: http://www.khronos.org/registry/sycl/specs/sycl-1.2.pdf
 :spirUrl: http://www.khronos.org/faq/spir
